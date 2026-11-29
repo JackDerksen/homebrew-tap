@@ -1,8 +1,8 @@
 class Redox < Formula
   desc "Terminal-based, Vim-like text editor built with MinUI"
   homepage "https://github.com/JackDerksen/redox"
-  url "https://github.com/JackDerksen/redox/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "418adbc688c18266e702e9266a7f622971fe38fe8f308a82856655c64192ae19"
+  url "https://github.com/JackDerksen/redox/archive/refs/tags/v0.10.2.tar.gz"
+  sha256 "86175323aba5128eacb5ac265e79cfa2379d0d03e4ffee2be44babca17445398"
   license "MIT"
 
   depends_on "rust" => :build
